@@ -4,3 +4,4 @@
 * ARTool : Boris Pokric - fiware-se-dunavnet
 * Poiproxy : Alberto Romeu - alrocar
 * Open City Database : Martin Lasak - mlasak
+* Social Network Enabler : Dirk Krause - dirkk0
