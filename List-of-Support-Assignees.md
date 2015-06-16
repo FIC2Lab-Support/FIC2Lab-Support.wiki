@@ -3,3 +3,4 @@
 * Context Aware Recommendation : Milenko Tosic - MilenkoVizLore
 * ARTool : Boris Pokric - fiware-se-dunavnet
 * Poiproxy : Alberto Romeu - alrocar
+* Open City Database : Martin Lasak - mlasak
