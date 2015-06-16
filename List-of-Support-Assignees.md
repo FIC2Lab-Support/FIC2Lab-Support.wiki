@@ -7,3 +7,4 @@
 * Social Network Enabler : Dirk Krause - dirkk0
 * TV Application Layer : Mu Mu - ULANCFIC
 * 3D-Map Tiles : Stefan Lemme - stlemme
+* OpenDataSoft : David Thoumas - thoumasd
