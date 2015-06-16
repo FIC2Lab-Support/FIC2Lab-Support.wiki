@@ -1,0 +1,5 @@
+# List of Support Assignees
+* Fusion Engine : Benjamin Molina - benmomo
+* Context Aware Recommendation : Milenko Tosic - MilenkoVizLore
+* ARTool : Boris Pokric - fiware-se-dunavnet
+* Poiproxy : Alberto Romeu - alrocar
