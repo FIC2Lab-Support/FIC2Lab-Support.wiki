@@ -14,4 +14,4 @@
 * Game Synchronization : Mattia Ryffel - weezah
 * Flexible and adaptive Text to Speech : Giulio Paci - giuliopaci
 * Leaderbord : Marcel Lancelle - vaifrax
-* Camera Artifact Rendering : Fabio Zünd - fzueneth
+* Camera Artifact Rendering : Fabio Zünd - fzuendeth
