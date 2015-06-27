@@ -15,4 +15,5 @@
 * Flexible and adaptive Text to Speech : Giulio Paci - giuliopaci
 * Leaderbord : Marcel Lancelle - vaifrax
 * Camera Artifact Rendering : Fabio Zünd - fzuendeth
+* Second Screen Framework : Christoph Ziegler  - christophziegler
 * App Generator : Loic Ortola - loicortola
