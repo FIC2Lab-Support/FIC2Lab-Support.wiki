@@ -17,3 +17,5 @@
 * Camera Artifact Rendering : Fabio Zünd - fzuendeth
 * Second Screen Framework : Christoph Ziegler  - christophziegler
 * App Generator : Loic Ortola - loicortola
+* Audio Mining : Peter Muryshkin, Heike Horstmann - IAIS4FIC2
+* Content Optimisation : Peter Muryshkin, Heike Horstmann - IAIS4FIC2
