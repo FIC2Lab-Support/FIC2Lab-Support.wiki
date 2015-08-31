@@ -19,3 +19,4 @@
 * App Generator : Loic Ortola - loicortola
 * Audio Mining : Peter Muryshkin, Heike Horstmann - IAIS4FIC2
 * Content Optimisation : Peter Muryshkin, Heike Horstmann - IAIS4FIC2
+* Content Enrichment : Miggi Zwicklbauer - mzwicklbauer
