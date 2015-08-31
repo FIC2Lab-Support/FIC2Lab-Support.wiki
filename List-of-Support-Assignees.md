@@ -20,3 +20,4 @@
 * Audio Mining : Peter Muryshkin, Heike Horstmann - IAIS4FIC2
 * Content Optimisation : Peter Muryshkin, Heike Horstmann - IAIS4FIC2
 * Content Enrichment : Miggi Zwicklbauer - mzwicklbauer
+* HBBTv Application Toolkit : Miggi Zwicklbauer - mzwicklbauer
